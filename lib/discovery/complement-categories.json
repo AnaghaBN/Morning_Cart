@@ -1,0 +1,6 @@
+{
+  "coffee": ["brewing", "drinkware", "dairy-alt"],
+  "brewing": ["coffee", "brewing", "drinkware"],
+  "drinkware": ["coffee", "dairy-alt", "brewing"],
+  "dairy-alt": ["coffee", "drinkware"]
+}

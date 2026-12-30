@@ -20,6 +20,9 @@
 # production
 /build
 
+# local JSON dev store (catalog copy + carts + orders)
+/data/state.json
+
 # misc
 .DS_Store
 *.pem

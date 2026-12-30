@@ -1,36 +1,61 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Morning Cart — storefront slice
 
-## Getting Started
+Semantic search, AI complement discovery, cart, and orders (no payments). Implements the **AI complements** plan.
 
-First, run the development server:
+## Prerequisites
+
+- Node 20+
+- **JSON mode (no Docker):** nothing else
+- **Postgres mode:** Docker or local/cloud Postgres
+
+## Setup — JSON mode (local test, no database)
 
 ```bash
+cp .env.example .env.local
+# Set STORAGE=json in .env.local (default if DATABASE_URL is unset)
+npm install
+npm run db:json-init
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Data lives in `data/state.json` (created on first init). Reset by deleting that file and running `db:json-init` again.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Setup — Postgres
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+docker compose up -d
+cp .env.example .env.local
+# STORAGE=postgres and DATABASE_URL=...
+npm install
+npm run db:migrate
+npm run db:seed
+npm run db:embed
+npm run dev
+```
 
-## Learn More
+Open [http://localhost:3000](http://localhost:3000).
 
-To learn more about Next.js, take a look at the following resources:
+## Scripts
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+| Script | Purpose |
+|--------|---------|
+| `npm run db:migrate` | Apply `lib/db/schema.sql` |
+| `npm run db:seed` | Load `scripts/catalog.json` |
+| `npm run db:embed` | Build catalog + complement embeddings |
+| `npm test` | Unit tests (guardrails) |
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Embeddings
 
-## Deploy on Vercel
+- With `OPENAI_API_KEY`: OpenAI `text-embedding-3-small`
+- Without: deterministic local hash embeddings (dev/demo)
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Plans
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- Metadata complements: `.cursor/plans/storefront_slice_final_*.plan.md`
+- **This build:** AI complement retrieval — `.cursor/plans/storefront_ai_complements_*.plan.md`
+
+See [docs/DEMO.md](docs/DEMO.md) and [docs/ADR.md](docs/ADR.md).
+
+## Optional: LangGraph shopping assistant
+
+Requires `OPENAI_API_KEY` and `ASSISTANT_ENABLED=true`. Chat at `/assistant` with search/cart tools and confirm-before-place-order. Details: [docs/ASSISTANT.md](docs/ASSISTANT.md).

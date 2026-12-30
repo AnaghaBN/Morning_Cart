@@ -1,0 +1,245 @@
+[
+  {
+    "slug": "ethiopian-yirgacheffe",
+    "title": "Ethiopian Yirgacheffe, 12oz",
+    "description": "Bright, floral, citrus notes. Light roast ideal for pour over and manual brew.",
+    "price_cents": 1800,
+    "stock": 24,
+    "image_url": "/images/coffee-yirgacheffe.svg",
+    "category": "coffee",
+    "tags": ["single-origin", "light-roast", "fruity"],
+    "complement_slugs": ["filter-papers-100", "ceramic-pour-over"]
+  },
+  {
+    "slug": "ceramic-pour-over",
+    "title": "Ceramic Pour-Over Dripper",
+    "description": "Classic cone dripper for clean cups and crisp acidity.",
+    "price_cents": 3200,
+    "stock": 10,
+    "image_url": "/images/pour-over.svg",
+    "category": "brewing",
+    "tags": ["pour-over", "manual"],
+    "complement_slugs": ["filter-papers-100", "gooseneck-kettle"]
+  },
+  {
+    "slug": "gooseneck-kettle",
+    "title": "Stovetop Gooseneck Kettle",
+    "description": "Precise pour control for pour-over and tea.",
+    "price_cents": 4500,
+    "stock": 8,
+    "image_url": "/images/kettle.svg",
+    "category": "brewing",
+    "tags": ["kettle", "pour-over"],
+    "complement_slugs": ["ceramic-pour-over", "digital-scale"]
+  },
+  {
+    "slug": "insulated-mug-12",
+    "title": "Insulated Travel Mug 12oz",
+    "description": "Keeps coffee hot for commutes and camping mornings.",
+    "price_cents": 2800,
+    "stock": 30,
+    "image_url": "/images/mug.svg",
+    "category": "drinkware",
+    "tags": ["travel", "insulated"]
+  },
+  {
+    "slug": "oat-milk-barista",
+    "title": "Oat Milk Barista Edition 1L",
+    "description": "Creamy plant milk steams well for lattes.",
+    "price_cents": 450,
+    "stock": 50,
+    "image_url": "/images/oat-milk.svg",
+    "category": "dairy-alt",
+    "tags": ["oat", "barista"]
+  },
+  {
+    "slug": "dark-roast-colombia",
+    "title": "Colombia Dark Roast, 12oz",
+    "description": "Chocolate and caramel notes. Bold finish for drip and french press.",
+    "price_cents": 1600,
+    "stock": 15,
+    "image_url": "/images/coffee-colombia.svg",
+    "category": "coffee",
+    "tags": ["dark-roast", "chocolate"]
+  },
+  {
+    "slug": "filter-papers-100",
+    "title": "Bleached Filter Papers, 100ct",
+    "description": "Standard cone filters for everyday pour-over brewing.",
+    "price_cents": 600,
+    "stock": 40,
+    "image_url": "/images/filters.svg",
+    "category": "brewing",
+    "tags": ["filters", "consumable"]
+  },
+  {
+    "slug": "digital-scale",
+    "title": "Coffee Scale with Timer",
+    "description": "0.1g accuracy with built-in brew timer.",
+    "price_cents": 3800,
+    "stock": 5,
+    "image_url": "/images/scale.svg",
+    "category": "brewing",
+    "tags": ["scale", "timer"]
+  },
+  {
+    "slug": "kenya-aa",
+    "title": "Kenya AA, 12oz",
+    "description": "Blackcurrant and grapefruit brightness. Great for V60.",
+    "price_cents": 1950,
+    "stock": 18,
+    "image_url": "/images/coffee-kenya.svg",
+    "category": "coffee",
+    "tags": ["african", "bright"]
+  },
+  {
+    "slug": "french-press-34oz",
+    "title": "Glass French Press 34oz",
+    "description": "Full-bodied immersion brewer for dark roasts.",
+    "price_cents": 2900,
+    "stock": 12,
+    "image_url": "/images/french-press.svg",
+    "category": "brewing",
+    "tags": ["french-press", "immersion"]
+  },
+  {
+    "slug": "aeropress-kit",
+    "title": "AeroPress Starter Kit",
+    "description": "Quick single-cup brewing with microfilters included.",
+    "price_cents": 4200,
+    "stock": 14,
+    "image_url": "/images/aeropress.svg",
+    "category": "brewing",
+    "tags": ["aeropress", "travel"]
+  },
+  {
+    "slug": "sumatra-mandheling",
+    "title": "Sumatra Mandheling, 12oz",
+    "description": "Earthy, syrupy body. Low acidity comfort coffee.",
+    "price_cents": 1700,
+    "stock": 20,
+    "image_url": "/images/coffee-sumatra.svg",
+    "category": "coffee",
+    "tags": ["indonesian", "earthy"]
+  },
+  {
+    "slug": "cold-brew-bottle",
+    "title": "Cold Brew Bottle 32oz",
+    "description": "Steep coarse grounds overnight for smooth cold coffee.",
+    "price_cents": 2400,
+    "stock": 16,
+    "image_url": "/images/cold-brew.svg",
+    "category": "drinkware",
+    "tags": ["cold-brew"]
+  },
+  {
+    "slug": "espresso-blend",
+    "title": "House Espresso Blend, 12oz",
+    "description": "Balanced shot with caramel sweetness for milk drinks.",
+    "price_cents": 1650,
+    "stock": 22,
+    "image_url": "/images/coffee-espresso.svg",
+    "category": "coffee",
+    "tags": ["espresso", "blend"]
+  },
+  {
+    "slug": "milk-frother-hand",
+    "title": "Handheld Milk Frother",
+    "description": "Foam oat or dairy milk for cappuccinos at home.",
+    "price_cents": 1900,
+    "stock": 25,
+    "image_url": "/images/frother.svg",
+    "category": "brewing",
+    "tags": ["frother", "latte"]
+  },
+  {
+    "slug": "ceramic-mug-set",
+    "title": "Ceramic Mug Set of 2",
+    "description": "12oz mugs for slow morning pour-over rituals.",
+    "price_cents": 2200,
+    "stock": 19,
+    "image_url": "/images/mug-set.svg",
+    "category": "drinkware",
+    "tags": ["ceramic", "gift"]
+  },
+  {
+    "slug": "almond-milk-unsweet",
+    "title": "Unsweetened Almond Milk 1L",
+    "description": "Light nutty milk for iced coffee and smoothies.",
+    "price_cents": 399,
+    "stock": 45,
+    "image_url": "/images/almond-milk.svg",
+    "category": "dairy-alt",
+    "tags": ["almond"]
+  },
+  {
+    "slug": "guatemala-huehuetenango",
+    "title": "Guatemala Huehuetenango, 12oz",
+    "description": "Honey sweetness and mild fruit. Versatile for drip.",
+    "price_cents": 1750,
+    "stock": 17,
+    "image_url": "/images/coffee-guatemala.svg",
+    "category": "coffee",
+    "tags": ["central-america", "honey"]
+  },
+  {
+    "slug": "burr-grinder-entry",
+    "title": "Entry Burr Grinder",
+    "description": "Consistent grind sizes for pour-over and espresso.",
+    "price_cents": 8900,
+    "stock": 6,
+    "image_url": "/images/grinder.svg",
+    "category": "brewing",
+    "tags": ["grinder", "burr"]
+  },
+  {
+    "slug": "decaf-swiss-water",
+    "title": "Swiss Water Decaf, 12oz",
+    "description": "Chemical-free decaf with caramel and nuts.",
+    "price_cents": 1850,
+    "stock": 13,
+    "image_url": "/images/coffee-decaf.svg",
+    "category": "coffee",
+    "tags": ["decaf"]
+  },
+  {
+    "slug": "thermos-20oz",
+    "title": "Stainless Thermos 20oz",
+    "description": "Leak-proof thermos for hiking and long meetings.",
+    "price_cents": 3400,
+    "stock": 11,
+    "image_url": "/images/thermos.svg",
+    "category": "drinkware",
+    "tags": ["thermos", "outdoor"]
+  },
+  {
+    "slug": "matcha-ceremony-set",
+    "title": "Matcha Ceremony Set",
+    "description": "Bowl, whisk, and scoop for traditional matcha.",
+    "price_cents": 5200,
+    "stock": 7,
+    "image_url": "/images/matcha.svg",
+    "category": "brewing",
+    "tags": ["matcha", "tea"]
+  },
+  {
+    "slug": "breakfast-blend",
+    "title": "Breakfast Blend, 12oz",
+    "description": "Mild and approachable for automatic drip machines.",
+    "price_cents": 1400,
+    "stock": 28,
+    "image_url": "/images/coffee-breakfast.svg",
+    "category": "coffee",
+    "tags": ["blend", "mild"]
+  },
+  {
+    "slug": "reusable-cup-sleeve",
+    "title": "Reusable Cup Sleeve",
+    "description": "Silicone sleeve fits most takeaway cups.",
+    "price_cents": 800,
+    "stock": 35,
+    "image_url": "/images/sleeve.svg",
+    "category": "drinkware",
+    "tags": ["accessory", "eco"]
+  }
+]
